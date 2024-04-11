@@ -1,4 +1,4 @@
 This is the index
 
-[Home)(home)
+[Home](home)
 [Page One](One)
